@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="抢单助手图标">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4C8DFF"/>
+      <stop offset="1" stop-color="#1B4FD8"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF2FF"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0A1F4D" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <!-- 圆角方块 -->
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#bg)"/>
+  <!-- 内层高光圆环 -->
+  <circle cx="256" cy="256" r="150" fill="#FFFFFF" opacity="0.10"/>
+  <!-- 闪电 -->
+  <g filter="url(#soft)">
+    <path d="M290 150 L210 285 L258 285 L238 360 L322 220 L274 220 L304 150 Z"
+          fill="url(#bolt)"/>
+  </g>
+</svg>

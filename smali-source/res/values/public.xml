@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="string" name="a11y_desc" id="0x7f010000" />
+    <public type="string" name="app_name" id="0x7f010001" />
+    <public type="xml" name="a11y" id="0x7f020000" />
+</resources>

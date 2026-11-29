@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-label="自动抢单示意">
+  <defs>
+    <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF2FF"/><stop offset="1" stop-color="#C6D8FF"/>
+    </linearGradient>
+    <linearGradient id="bb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4C8DFF"/><stop offset="1" stop-color="#1B4FD8"/>
+    </linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#1B3A7A" flood-opacity="0.25"/></filter>
+  </defs>
+  <!-- 手机 -->
+  <g filter="url(#sh)">
+    <rect x="150" y="40" width="260" height="400" rx="44" fill="#0F1E3A"/>
+    <rect x="162" y="54" width="236" height="372" rx="34" fill="url(#ph)"/>
+  </g>
+  <!-- 屏幕内的单 -->
+  <g>
+    <rect x="184" y="120" width="192" height="64" rx="14" fill="#FFFFFF"/>
+    <rect x="200" y="138" width="96" height="10" rx="5" fill="#8AA6E0"/>
+    <rect x="200" y="156" width="64" height="8" rx="4" fill="#B8C9EE"/>
+    <rect x="320" y="138" width="44" height="28" rx="8" fill="url(#bb)"/>
+  </g>
+  <g>
+    <rect x="184" y="196" width="192" height="64" rx="14" fill="#FFFFFF"/>
+    <rect x="200" y="214" width="84" height="10" rx="5" fill="#8AA6E0"/>
+    <rect x="200" y="232" width="72" height="8" rx="4" fill="#B8C9EE"/>
+    <rect x="320" y="214" width="44" height="28" rx="8" fill="url(#bb)"/>
+  </g>
+  <!-- 抓取手/闪电标记 -->
+  <g filter="url(#sh)">
+    <circle cx="336" cy="330" r="46" fill="url(#bb)"/>
+    <path d="M348 306 L330 334 L341 334 L337 354 L356 328 L345 328 L350 306 Z" fill="#fff"/>
+  </g>
+  <text x="120" y="470" font-family="system-ui,sans-serif" font-size="20" fill="#5B6B8C">订单出现 · 秒速抢单</text>
+</svg>

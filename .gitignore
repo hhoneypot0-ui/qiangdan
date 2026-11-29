@@ -1,0 +1,10 @@
+# OS / 编辑器杂项
+Thumbs.db
+.DS_Store
+*.tmp
+.idea/
+.vscode/
+
+# 任何凭据都不要进仓库
+*.token
+*.env

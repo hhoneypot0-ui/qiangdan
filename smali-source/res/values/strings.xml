@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">自动监听互助列表并接单</string>
+    <string name="app_name">抢单助手</string>
+</resources>
