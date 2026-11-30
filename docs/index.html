@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>抢单助手 · 校园互助自动抢单</title>
-<meta name="description" content="抢单助手：在微信校园互助小程序里自动刷新、识别蓝色按钮、秒速抢单。手机和电脑都能用。">
+<title>抢单助手 · 校园互助自动抢单工具</title>
+<meta name="description" content="抢单助手：把手机留在校园互助小程序，自动刷新、识别蓝色按钮、秒速下单。手机为主、电脑辅助，三步上手。">
+<meta property="og:title" content="抢单助手 · 校园互助自动抢单工具">
+<meta property="og:description" content="自动刷新 · 截图识别 · 秒速下单。手机为主、电脑辅助，三步上手。">
+<meta property="og:image" content="assets/icon.svg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,128 +15,110 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <defs><linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8DFF"/><stop offset="1" stop-color="#1B4FD8"/></linearGradient></defs>
-        <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#n)"/>
-        <path d="M38 16 L25 37 L33 37 L29 50 L45 29 L37 29 L42 16 Z" fill="#fff"/>
-      </svg>
-      抢单助手
+    <a class="brand" href="#top" aria-label="抢单助手首页">
+      <img src="assets/icon.svg" alt="抢单助手图标" width="34" height="34">
+      <span>抢单助手</span>
     </a>
     <nav class="menu">
+      <a href="#how">原理</a>
       <a href="#features">功能</a>
       <a href="#steps">上手</a>
       <a href="#platforms">平台</a>
-      <a href="#faq">常见问题</a>
-      <a class="btn ghost" href="#report">有问题？</a>
+      <a href="#faq">常见问答</a>
+      <a class="btn ghost" href="#report">提 Issue</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
+
 <section class="hero">
   <div class="wrap">
     <div>
       <span class="kick">校园互助 · 自动抢单</span>
-      <h1>订单一出现，<br>帮你秒速抢下。</h1>
-      <p class="lead">把手机留在互助页，抢单助手在后台自动刷新、认出那个蓝色的抢单按钮、抢到手。你只管放着，不用一直盯。</p>
+      <h1>订单一出现<br><span class="grad">帮你 0.1 秒抢下</span></h1>
+      <p class="lead">把手机停在互助小程序页面，抢单助手在后台自动刷新、认出那个蓝色的「抢单」按钮、点到它。你不用一直盯，也不用手快过别人。</p>
       <div class="cta">
         <a class="btn" href="#steps">三步开始用</a>
-        <a class="btn ghost" href="#faq">先看常见问题</a>
+        <a class="btn ghost" href="#how">它是怎么抢的</a>
       </div>
+      <ul class="hero-tags">
+        <li>自动刷新</li><li>截图识别</li><li>关键词过滤</li><li>接满自动停</li>
+      </ul>
     </div>
     <div class="art"><img src="assets/hero.svg" alt="自动抢单示意"></div>
   </div>
 </section>
 
-<section id="features">
+<section id="how">
+  <div class="wrap center-head">
+    <h2>它是怎么抢到的</h2>
+    <p class="sec-sub">不是"比谁手快"，而是把盯页面这一步交给它，你只管放着。</p>
+  </div>
   <div class="wrap">
-    <h2>它能帮你做什么</h2>
-    <p class="sec-sub">不用学任何教程，按界面提示点就行。下面这些是它自动帮你做的。</p>
-    <div class="grid">
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 3v6h-6"/></svg></div>
-        <h3>一直自动刷新</h3>
-        <p>页面每隔很短的时间自动刷一次，订单一出来就抓得到，不会漏。</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
-        <h3>认出蓝色按钮</h3>
-        <p>靠截图看颜色，找出那个蓝色的"抢单"按钮，点它的位置。不受小程序限制。</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></div>
-        <h3>时间窗口</h3>
-        <p>可以设只在某个时间段抢，比如只在开单那几分钟，平时不耗着。</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div>
-        <h3>关键词过滤</h3>
-        <p>只想接某类单？写关键词，带这些字的才抢，别的自动跳过。</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h3>免弹窗授权</h3>
-        <p>配好之后录屏授权不用再弹框打断你，一次设置长期用。</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FD8" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div>
-        <h3>抢到就提醒</h3>
-        <p>抢到单会提醒你一声，接满自动停，不用你一直守着。</p>
-      </div>
+    <div class="flow">
+      <div class="flow-item"><div class="f-ic">①</div><h3>自动刷新</h3><p>每隔一秒多点自动刷一次互助列表，新单立刻进视野，不漏。</p></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-item"><div class="f-ic">②</div><h3>认蓝色按钮</h3><p>小程序不让直接点，它就截图看颜色，专挑那个蓝色「抢单」按钮。</p></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-item"><div class="f-ic">③</div><h3>点到 + 过滤</h3><p>点到按钮下单，同时按你设的关键词/屏蔽词过滤，不接的单直接跳过。</p></div>
     </div>
   </div>
 </section>
 
-<section id="steps" class="center" style="background:linear-gradient(180deg,#EEF4FF,#fff)">
+<section id="features">
+  <div class="wrap center-head">
+    <h2>能帮你做的</h2>
+    <p class="sec-sub">照着界面点就行，不用看说明书。下面这些是它自动帮你做的。</p>
+  </div>
   <div class="wrap">
-    <h2>三步开始用</h2>
-    <p class="sec-sub">全程跟着界面走就行，不需要看说明书。下面是那三步的大白话版。</p>
-    <div class="steps">
-      <div class="step"><div class="n"></div><div><h3>开无障碍权限</h3><p>按界面里的按钮跳转到系统设置，把"抢单助手"打开。这一步是它读屏幕、自动点击的基础。</p></div></div>
-      <div class="step"><div class="n"></div><div><h3>授权录屏</h3><p>点"授权录屏"，它靠截图来认出蓝色按钮。点一次就好，之后自动帮你开着。</p></div></div>
-      <div class="step"><div class="n"></div><div><h3>切到互助页，放着</h3><p>打开微信的校园互助小程序，停在刷单那一页。它会自动刷、自动抢。你该干嘛干嘛。</p></div></div>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 3v6h-6"/></svg></div><h3>持续刷新</h3><p>间隔可调，订单一出就抓，不漏不空转。</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div><h3>截图识别按钮</h3><p>绕开小程序限制，靠颜色精准点蓝色抢单按钮。</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>时间窗口</h3><p>只在开单那几分钟跑，平时不耗着、不空刷。</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>关键词 / 屏蔽词</h3><p>只接你要的，带屏蔽词的单自动跳过。</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><h3>免弹窗授权</h3><p>录屏授权配好一次，之后长期不弹框打断。</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></div><h3>抢到就提醒</h3><p>到手提醒你，接满设定的单数自动停。</p></div>
     </div>
+  </div>
+</section>
+
+<section id="steps" class="tint">
+  <div class="wrap">
+    <div class="center-head"><h2>三步开始用</h2><p class="sec-sub">全程跟着界面走，三步就走完。</p></div>
+    <ol class="steps">
+      <li><div class="s-n">1</div><div><h3>开无障碍权限</h3><p>点界面里的按钮跳系统设置，把「抢单助手」打开。这是它读屏幕、自动点击的基础。</p></div></li>
+      <li><div class="s-n">2</div><div><h3>授权录屏</h3><p>点「授权录屏」同意一次。它靠截图认按钮，之后会自动帮你保持开启。</p></div></li>
+      <li><div class="s-n">3</div><div><h3>切到互助页，放着</h3><p>打开微信的校园互助小程序，停在刷单页。它自动刷、自动抢，你该干嘛干嘛。</p></div></li>
+    </ol>
   </div>
 </section>
 
 <section id="platforms">
-  <div class="wrap">
-    <h2>支持的平台</h2>
-    <p class="sec-sub">手机端是主力，电脑上也能配着一起用。</p>
-    <div class="plat">
-      <div class="card">
-        <span class="badge">Android</span>
-        <h3>手机 / 平板</h3>
-        <p>主战场。装 APK、开两个权限、停在互助页，剩下的它自动做。实测一加 / OPPO 等机型，Android 11 及以上可用。</p>
-      </div>
-      <div class="card">
-        <span class="badge">Windows</span>
-        <h3>电脑端</h3>
-        <p>配合 USB 调试连手机，用 adb 远程装、远程配、看运行日志；也能用电脑做测试页调按钮识别。适合想精调参数的用户。</p>
-      </div>
-    </div>
+  <div class="wrap center-head"><h2>手机为主，电脑辅助</h2><p class="sec-sub">手机上用，电脑上能配着调参、看日志。</p></div>
+  <div class="wrap plat">
+    <div class="card"><span class="badge">Android</span><h3>手机 / 平板</h3><p>主战场。装 APK、开两个权限、停在互助页，剩下它自动做。Android 11 及以上实测可用。</p></div>
+    <div class="card"><span class="badge">Windows</span><h3>电脑端</h3><p>USB 连手机，用 adb 远程装、远程配、实时看运行日志；也能在电脑做测试页调按钮识别。适合想精调参数的用户。</p></div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <h2 class="center">常见问题</h2>
-    <p class="sec-sub center">用之前先扫一眼，能避开大部分"出问题了"的情况。</p>
+    <div class="center-head"><h2>常见问答</h2><p class="sec-sub">用之前扫一眼，能避开大部分"出问题了"。</p></div>
     <div class="faq">
-      <details open><summary>点"授权录屏"没反应 / 一直识别不到按钮？</summary><p>多半是录屏权限没真正给到。用电脑连手机，把系统级授权补上就行（详见 README 的"授权"一节）。</p></details>
-      <details><summary>为什么默认是蓝色主题？</summary><p>这是默认配色，想换粉色在"高级设置 → 配色"里点一下切换主题就行。</p></details>
-      <details><summary>它会不会乱点、点到不该点的地方？</summary><p>它只在互助页、并且只认那个蓝色抢单按钮的颜色和位置，配合关键词过滤，误点概率很低。接满设定的单数会自动停。</p></details>
-      <details><summary>重启手机后还要重新设置吗？</summary><p>部分机型重启后系统会重置无障碍，需要重开一次。授权配置一般还在。</p></details>
-      <details><summary>在哪里反馈问题？</summary><p>用下面这个按钮，直接到 GitHub 提 issue，把现象和日志写清楚。</p></details>
+      <details open><summary>点「授权录屏」没反应 / 一直认不到按钮？</summary><p>多半是录屏权限没真正给到。用电脑连手机把系统级授权补上（见仓库 README 的"授权"一节），或换一个系统授权来源再试。</p></details>
+      <details><summary>它会不会乱点到别的地方？</summary><p>它只在互助页、只认那个蓝色抢单按钮的颜色和位置，再配合关键词/屏蔽词过滤，误点概率很低。接满你设的单数就自动停。</p></details>
+      <details><summary>默认主题为什么是蓝色？</summary><p>这是默认配色。想换粉色：进「高级设置 → 配色」点一下切换主题即可。</p></details>
+      <details><summary>重启手机后还要重设吗？</summary><p>部分机型重启后系统会重置无障碍，需要重开一次；关键词/屏蔽词等配置一般还在。</p></details>
+      <details><summary>在哪里反馈问题 / 提建议？</summary><p>用下面的按钮直接到 GitHub 提 issue，写清机型、安卓版本、现象和运行日志。</p></details>
     </div>
   </div>
 </section>
 
-<section id="report" style="padding-top:0">
+<section id="report" style="padding-top:8px">
   <div class="wrap">
     <div class="report">
-      <div><h2>遇到 bug 或想提建议？</h2><p>到 GitHub 仓库提一个 issue，附上手机型号、安卓版本和运行日志，看到就会处理。</p></div>
+      <div><h2>遇到 bug 或有想法？</h2><p>到 GitHub 提一个 issue，附上机型、安卓版本、现象和运行日志，看到就处理。</p></div>
       <a class="btn" id="ghIssue" href="https://github.com/hhoneypot0-ui/qiangdan/issues">到 GitHub 提</a>
     </div>
   </div>
@@ -143,14 +128,19 @@
 
 <footer>
   <div class="wrap">
-    <p>抢单助手 · 校园互助学习工具</p>
-    <p class="disc">免责声明：本软件仅供学习交流，请勿用于违反平台或服务条款的用途。由此产生的一切后果由使用者自行承担；开发者不承诺对任何直接或间接损失负责。</p>
+    <p><strong>抢单助手</strong> · 校园互助学习工具 · 基于原版 com.dsh.qiang 二次开发</p>
+    <p class="disc">免责声明：本软件仅供学习交流，请勿用于违反平台或服务条款的用途。由此产生的一切后果由使用者自行承担，开发者不承诺对任何直接或间接损失负责。使用请确认不违反你所在学校的规定。</p>
   </div>
 </footer>
 
 <script>
 // 仓库：hhoneypot0-ui/qiangdan；如需改名，改这里 + 上面 a[href] 两处
 document.getElementById('ghIssue').href = "https://github.com/hhoneypot0-ui/qiangdan/issues";
+// 简单入场动画
+document.querySelectorAll('.fade').forEach(el=>{
+  new IntersectionObserver((en,ob)=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ob.unobserve(x.target);}}),{threshold:.1}).observe(el);
+});
+document.querySelectorAll('section').forEach(s=>s.classList.add('fade'));
 </script>
 </body>
 </html>

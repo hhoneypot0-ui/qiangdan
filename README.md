@@ -1,90 +1,107 @@
 <div align="center">
 
-![抢单助手](qiangdan.png)
+<img src="assets/icon.svg" alt="抢单助手" width="96" height="96">
 
 # 抢单助手
 
-校园互助 · 自动抢单工具（Android）
+**校园互助 · 自动抢单工具（Android）**
 
-**订单一出现，帮你秒速抢下。** 手机停在互助页，后台自动刷新、认出蓝色按钮、点它。
+把手机停在互助小程序页面，它在后台自动刷新、认出蓝色「抢单」按钮、秒速下单。你不用盯、也不用比手快。
 
-[官网](https://hhoneypot0-ui.github.io/qiangdan) · [功能](#功能) · [快速上手](#快速上手) · [有问题？到 GitHub 提](https://github.com/hhoneypot0-ui/qiangdan/issues)
+[![官网](https://img.shields.io/badge/官网-点击进入-2F6BF7?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/)
+[![平台](https://img.shields.io/badge/平台-Android_11%2B%20·%20Windows-4C8DFF?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/#platforms)
+[![状态](https://img.shields.io/badge/学习工具-仅供参考-16A34A?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/#faq)
+
+**[→ 打开官网](https://hhoneypot0-ui.github.io/qiangdan/)** · [功能](#功能) · [快速上手](#快速上手) · [配置](#配置项) · [有问题？提 Issue](https://github.com/hhoneypot0-ui/qiangdan/issues)
 
 </div>
 
 ---
 
-## 官网
+## 它能做什么
 
-响应式静态官网，放在本仓库 `docs/` 目录，用 GitHub Pages 部署：
+- 持续**自动刷新**互助列表，新单不漏。
+- 小程序不让直接点按钮，它就**截图看颜色**，专认那个蓝色「抢单」按钮并点击。
+- **关键词 / 屏蔽词**过滤：只接你要的，带屏蔽词的单自动跳过。
+- **时间窗口**：只在开单那几分钟跑，平时不空转。
+- **接满自动停**，到手**提醒**一声。
+- 录屏授权**配好一次、长期不弹框**。
 
-- 仓库 **Settings → Pages → Source: Deploy from a branch → main branch /docs**
-- 启用后地址为：`https://<你的账号>.github.io/qiangdan/`
-- 手机（Android）和电脑（Windows）都能正常打开，自适应布局。
-
-> 本仓库：`hhoneypot0-ui/qiangdan`；官网由 GitHub Pages 从 `main / docs` 部署。
-
-## 功能
-
-- 一直自动刷新，不漏单
-- 截图识别蓝色「抢单」按钮并点击（不受小程序节点限制）
-- 时间窗口、关键词过滤、接满自动停
-- 免弹窗录屏授权（系统级授权一次配好）
-- 抢到单提醒
-- 默认蓝色主题，可切粉色
-- 有问题直接跳转 GitHub 提 issue
+> 它是"帮你盯页面"，不是"比谁手快"——把刷新和点击交给它，你只管放着。
 
 ## 目录结构
 
 ```
-docs/           官网（GitHub Pages 静态站）
-  index.html    主页（响应式）
-  css/          样式
-  assets/       SVG 矢量图（图标 / logo / favicon / hero）
-smali-source/   基于原版 com.dsh.qiang 的 smali 源码（含本项目的全部改动）
-apk/            打好的 APK
-qiangdan.png    app 图标
+docs/            官网（GitHub Pages 静态站，响应式，手机/电脑自适应）
+  index.html     主页
+  css/           样式
+  assets/        SVG 矢量图：icon / logo / favicon / hero
+smali-source/    基于原版 com.dsh.qiang 的 smali 源码（含本项目全部改动）
+apk/             打好的 APK（qiangdan.apk）
+assets/          图标与矢量图（SVG，仓库/官网共用）
 ```
 
 ## 快速上手（手机端）
 
 1. 安装 `apk/qiangdan.apk`。
 2. 打开 app，按界面顺序：
-   - **开无障碍**：点按钮跳系统设置，把「抢单助手」打开。
-   - **授权录屏**：点一下，截图识别自动开启。
-   - **开始抢单**，然后切到微信互助小程序的刷单页放着。
+   - **开无障碍** → 跳系统设置把「抢单助手」打开；
+   - **授权录屏** → 同意一次（截图识别会自动保持开启）；
+   - **开始抢单**，然后切到微信校园互助小程序的刷单页放着。
 
-用电脑配合（Windows）时，USB 连手机后：
+> 部分机型（如 ColorOS）重启后系统会重置无障碍，需要重开一次；关键词/屏蔽词等配置一般保留。
+
+## 用电脑配合（Windows）
+
+USB 连手机后，可用 adb 远程装、配、看日志：
 
 ```bash
 adb install apk/qiangdan.apk
-# 让录屏/通知授权免弹窗（按系统需要，部分机型 shell 无法写 secure 设置，需手动开）
+# 让录屏/通知授权免弹窗（按系统需要；部分机型 shell 无法写 secure 设置，需手动开）
 adb shell appops set com.dsh.qiang PROJECT_MEDIA allow
 adb shell appops set com.dsh.qiang POST_NOTIFICATION allow
+# 无障碍（同上，部分机型需手动）
 adb shell settings put secure enabled_accessibility_services "com.dsh.qiang/.GrabService"
 adb shell settings put secure accessibility_enabled 1
 ```
 
+运行日志：`/sdcard/Download/qiang/grab_log.txt`。
+
+## 配置项
+
+app 的关键词/屏蔽词等**存在配置文件**里（界面无单独输入框），键如下：
+
+| 键 | 含义 | 示例 |
+|---|---|---|
+| `kw` | 抢单关键词（逗号分隔） | `抢单,接单,立即抢` |
+| `exclude_item` | 屏蔽物品 | `桶装水,大件,快递柜` |
+| `exclude_loc` | 屏蔽地点 | `送上楼,送到宿舍` |
+| `exclude_other` | 屏蔽其他 | `查寝,代寝,讲座` |
+| `limit` | 一次最多接几单 | `5` |
+| `refresh_ms` | 刷新间隔（毫秒） | `1500` |
+
+文件位置：`shared_prefs/qiang.xml`（debug 版可用 `adb run-as com.dsh.qiang` 读写）。
+
 ## 本地重编译（可选）
 
 ```bash
-# 需要 apktool + JDK
 java -jar apktool.jar b smali-source -o out.apk
 zipalign -f -p 4 out.apk aligned.apk
 apksigner sign --ks your.keystore --out signed.apk aligned.apk
 ```
 
-## 有问题？
+## 官网
 
-到 [GitHub Issues](https://github.com/hhoneypot0-ui/qiangdan/issues) 提一个，写清手机型号、安卓版本、现象和运行日志（`/sdcard/Download/qiang/grab_log.txt`）。
+放在 `docs/`，用 GitHub Pages 部署：
+**Settings → Pages → Deploy from a branch → main branch /docs**，启用后地址：
+`https://hhoneypot0-ui.github.io/qiangdan/`
+
+## 反馈
+
+到 [GitHub Issues](https://github.com/hhoneypot0-ui/qiangdan/issues) 提一个，写清**机型、安卓版本、现象、运行日志**。
 
 ---
 
-## 待办（交给能 push 的人）
+## 免责声明
 
-- [ ] 建 GitHub 仓库 `qiangdan`（公开，才能用免费 Pages；第三方改版源码公开，注意合规风险）
-- [ ] 把本目录 push 上去
-- [ ] 开 GitHub Pages（main / docs）
-- [x] 账号/仓库已定为 `hhoneypot0-ui/qiangdan`（官网里的 Issues 链接已指向它）
-
-> 免责声明：本软件仅供学习交流，请勿用于违反平台或服务条款的用途；后果由使用者自行承担。
+本软件仅供**学习交流**，请勿用于违反平台或服务条款的用途。使用请确认不违反你所在学校的规定；由此产生的一切后果由使用者自行承担，开发者不承诺对任何直接或间接损失负责。
