@@ -10,9 +10,10 @@
 
 [![官网](https://img.shields.io/badge/官网-点击进入-2F6BF7?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/)
 [![平台](https://img.shields.io/badge/平台-Android_11%2B%20·%20Windows-4C8DFF?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/#platforms)
+[![开源](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 [![状态](https://img.shields.io/badge/学习工具-仅供参考-16A34A?style=flat-square)](https://hhoneypot0-ui.github.io/qiangdan/#faq)
 
-**[→ 打开官网](https://hhoneypot0-ui.github.io/qiangdan/)** · [功能](#功能) · [快速上手](#快速上手) · [配置](#配置项) · [有问题？提 Issue](https://github.com/hhoneypot0-ui/qiangdan/issues)
+**[→ 官网](https://hhoneypot0-ui.github.io/qiangdan/)** · [下载 APK（GitHub Release）](https://github.com/hhoneypot0-ui/qiangdan/releases) · [功能](#功能) · [快速上手](#快速上手) · [配置](#配置项) · [有问题？提 Issue](https://github.com/hhoneypot0-ui/qiangdan/issues)
 
 </div>
 
