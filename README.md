@@ -36,7 +36,7 @@ docs/            官网（GitHub Pages 静态站，响应式，手机/电脑自�
   index.html     主页
   css/           样式
   assets/        SVG 矢量图：icon / logo / favicon / hero
-smali-source/    基于原版 com.dsh.qiang 的 smali 源码（含本项目全部改动）
+smali-source/    本项目 smali 源码（apktool 反编译 + 全部改动）
 apk/             打好的 APK（qiangdan.apk）
 assets/          图标与矢量图（SVG，仓库/官网共用）
 ```
