@@ -95,8 +95,8 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--sub);font-siz
 footer .disc{max-width:660px;margin:14px auto 0;font-size:.8rem;opacity:.85}
 
 /* 入场动画 */
-.fade{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
-.fade.in{opacity:1;transform:none}
+html.anim .fade{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+html.anim .fade.in{opacity:1;transform:none}
 
 /* 响应式 */
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:26px}.hero .art{max-width:280px}.grid{grid-template-columns:1fr 1fr}h1{font-size:2.1rem}}

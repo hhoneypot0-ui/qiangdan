@@ -136,11 +136,16 @@
 <script>
 // 仓库：hhoneypot0-ui/qiangdan；如需改名，改这里 + 上面 a[href] 两处
 document.getElementById('ghIssue').href = "https://github.com/hhoneypot0-ui/qiangdan/issues";
-// 简单入场动画
-document.querySelectorAll('.fade').forEach(el=>{
-  new IntersectionObserver((en,ob)=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ob.unobserve(x.target);}}),{threshold:.1}).observe(el);
-});
+// 入场动画：默认内容可见；仅 JS 可用时淡入，并 1.5s 后强制全部显示，杜绝白屏
+document.documentElement.classList.add('anim');
 document.querySelectorAll('section').forEach(s=>s.classList.add('fade'));
+if('IntersectionObserver' in window){
+  var ob=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');ob.unobserve(x.target);}});},{threshold:.08});
+  document.querySelectorAll('.fade').forEach(function(el){ob.observe(el);});
+  setTimeout(function(){document.querySelectorAll('.fade').forEach(function(el){el.classList.add('in');});},1500);
+}else{
+  document.querySelectorAll('.fade').forEach(function(el){el.classList.add('in');});
+}
 </script>
 </body>
 </html>
